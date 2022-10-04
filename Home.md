@@ -5,6 +5,5 @@ Voor de goede orde is het handig om te weten dat elke pagina is ingedeeld in vie
 Grid heeft een unieke eenheid waar je de columns en rows mee kan schalen namelijk een fractional unit `fr`. Een `1fr` is één deel van de beschikbare ruimte.
 
 Schetsen met uitleg:
-
-* [Basic](https://github.com/ThomasScheepers/the-client-layout-in-css/wiki/Basic)
 * [Advanced](https://github.com/ThomasScheepers/the-client-layout-in-css/wiki/Advanced)
+* [Basic](https://github.com/ThomasScheepers/the-client-layout-in-css/wiki/Basic)
