@@ -11,13 +11,18 @@ Hier is de main als eerste aan de beurd. Ik heb hem verspreid over twee columns 
 Deze pagina is ingedeeld in een 2 x 2 grid met de linker kant groter dan de rechter kant. Dit heb ik gedaan door de linker column een waarde van 5fr te geven.
 
 ## Layout 5
+De pagina is verdeeld in twee columns en drie rows. De header is een eigen row en de rest is verdeeld. Zo is de main een eigen column maar zijn de nav en de footer samengevoegd. De nav is het grootst met een fr van 5.
 
 ## Layout 6
+Deze pagina is ingedeeld in drie columns en twee rows. De footer loopt helemaal naar boven toe en deelt de eerste row met de header.
 
 ## Layout 7
+De pagina is ingedeeld in twee columns en drie rows waarbij de navigatie helemaal naar beneden loopt. De navigatie is 1fr en de rest 3fr.
 
 ## Layout 8
+De header is een unieke row en de nav, main en footer delen een row. In deze pagina zitten drie columns en ze hebben allemaal een eenheid van 1fr.
 
 ## Layout 9
+Ik vind deze het meeste op een echte website lijken. De header zit in de hoek en zowel de row als de column waar de header in zit heeft een eenheid van 1fr. Zo is het een vierkantje. de nav neemt de rest van de row op. De main is het grootste vlak en heeft een eigen row met een waarde van 5fr en de footer 1fr.
 
 ## Breakdown schetsen
