@@ -11,13 +11,18 @@ Dit is de eerste keer werken met een overlap. Ik tel het kruis niet mee want dat
 Dit was een hele moeilijke en ik heb het op een hele unieke manier opgelost. Doormiddel van `clip-path: polygon(0% 0%, 100% 0%, 100% 85%, 0% 100%);` kan je de container van je div aanpassen en bepaalde hoeken maken aan de hand van graden. Door daar mee te spelen kan je ieder element aanpassen zodat het past. Op mijn breakdown schets is goed te zien hoe het in elkaar zit.
 
 ## Layout 5
+Deze vond ik erg moeilijk. Met `Position: relative;` `top: 0;` `left: 100px;` kan je de elementen een beetje in de juiste richting sturen. Ik heb ook veel `grid-column: 3 / 5;` gedaan. Dit zorgt er voor dat je element de breedte van column drie tot vijf pakt. Als je daar een z-index aan toevoegt kan je de rows en columns over elkaar schuiven.
 
 ## Layout 6
+De main en de footer zijn hier twee grote blokken en de header en de nav zijn er overheen gezet met een z-index. Doormiddel van `grid-row: 3 / 5;` en `grid-row: 4 / 6;` heb ik de elementen neergezet.
 
 ## Layout 7
+Dit vond ik de lastigste. Deze layout lijkt op layout vijf dus ik ben vanuit daar verder gaan werken in een nieuw document. je kan de elementen positioneren met `top:10;` en `left:-100;` als voorbeeld. Ik heb een hoop moeite gehad met de juiste vorm te behouden. Door middel van `aspect-ratio: 1;` in de CSS kan je een gelijke vorm maken. met `transform: rotate(45deg);` kan je het element 45 graden draaien. Zo maak je van een vierkantje een ruitje.
 
 ## Layout 8
+Ik heb hier heel veel me waardes gespeeld om de elementen uit zicht te laten verdwijnen.
 
 ## Layout 9
+Dit moet je in vierkanten neerzetten en daarna pas in cirkels transformeren. Dit doe je door middel van de `border-radius: 50;` in de CSS te zetten.
 
 ## Breakdown schetsen
