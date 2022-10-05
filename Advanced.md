@@ -35,3 +35,9 @@ Ik heb hier heel veel me waardes gespeeld om de elementen uit zicht te laten ver
 Dit moet je in vierkanten neerzetten en daarna pas in cirkels transformeren. Dit doe je door middel van de `border-radius: 50;` in de CSS te zetten.
 
 ## Breakdown schetsen
+![IMG_5385](https://user-images.githubusercontent.com/60781257/194001984-f91d2da0-56b7-4e7b-b172-67aa2712225c.jpeg)
+![IMG_5386](https://user-images.githubusercontent.com/60781257/194002005-e40f2689-8a17-4a2a-8759-6af4a3259f5a.jpeg)
+![IMG_5387](https://user-images.githubusercontent.com/60781257/194002031-6107e3c7-a641-4407-a931-ddae5b1b7dae.jpeg)
+![IMG_5388](https://user-images.githubusercontent.com/60781257/194002053-c2a178be-86cc-4436-ac4d-b8a8fcc4fcdf.jpeg)
+![IMG_5389](https://user-images.githubusercontent.com/60781257/194002081-f52a2535-08e1-41e9-a7cc-068f551080ad.jpeg)
+
