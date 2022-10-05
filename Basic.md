@@ -35,3 +35,10 @@ De header is een unieke row en de nav, main en footer delen een row. In deze pag
 Ik vind deze het meeste op een echte website lijken. De header zit in de hoek en zowel de row als de column waar de header in zit heeft een eenheid van 1fr. Zo is het een vierkantje. de nav neemt de rest van de row op. De main is het grootste vlak en heeft een eigen row met een waarde van 5fr en de footer 1fr.
 
 ## Breakdown schetsen
+![IMG_5381](https://user-images.githubusercontent.com/60781257/194001047-4204a81e-bc65-4b95-bbc3-878ebac4c325.jpeg)
+![IMG_5382](https://user-images.githubusercontent.com/60781257/194001081-cfeb89d2-3d58-4f56-9ec9-41178
+![IMG_5383](https://user-images.githubusercontent.com/60781257/194001108-e00ca3c0-4142-4e35-b0d2-9be3defc597d.jpeg)
+9ad22e0.jpeg)
+![IMG_5384](https://user-images.githubusercontent.com/60781257/194001122-53f9f842-507f-4d24-a14c-cddbdee847e8.jpeg)
+
+
